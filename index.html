@@ -1,721 +1,999 @@
-<!DOCTYPE html >
-<html lang="vi">
+<!DOCTYPE html>
+<html lang="vi" class="light">
 <head>
-    <meta content="text/html; charset=utf-8" http-equiv="content-type">
-    <meta content="telephone=no" name="format-detection">
-    <title>Tra cứu KQHT-vnEdu</title>
-    <meta property="og:title" content="Tra cứu KQHT-vnEdu" />
-    <meta name="description" content="Tra cứu KQHT-vnEdu được phát triển bởi tập đoàn VNPT nhằm cung cấp các sản phẩm, giải pháp, dịch vụ cho các đối tượng trong ngành giáo dục gồm: học sinh, phụ huynh, giáo viên và các cán bộ quản lý của Trường, PGD, SGD, vnedu"/>
-    <meta property="og:description" content="Tra cứu KQHT-vnEdu được phát triển bởi tập đoàn VNPT nhằm cung cấp các sản phẩm, giải pháp, dịch vụ cho các đối tượng trong ngành giáo dục gồm: học sinh, phụ huynh, giáo viên và các cán bộ quản lý của Trường, PGD, SGD, vnedu" />
-    <meta name="keywords" content="Tra cứu KQHT-vnEdu Thank you"/>
-    <meta name="google-site-verification" content="OOINewChQLK4QUqbWfIVwkoIHuS3KC49Y3vpknPTWqY" />
-    <meta property="og:image" content="/common/v1/image/logo.png"/>
-    <meta property="og:url" content="https://vnedu.vn/" />
-    <meta property="og:type" content="website" />
-    <meta name="author" content="vnedu.vn" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-    <meta name="google-site-verification" content="g6l53HIDlkOjyhzXxijXyQ4W-0xM6R6E6s_1gzIcxKg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    
-    <link rel="stylesheet" href="page/assets/bootstrap/css/bootstrap.css">
-    <link rel="stylesheet" href="page/assets/main.css?v=30122026">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    </head>
-<body>
-
-<style>
-    .container-fluid.result-learn{
-        font-family: 'Inter', sans-serif;
-        /*font-size: 13pt;*/
-    }
-
-    .form-row .form-control {
-        height: 28px;
-        font-size: 10pt;
-        @media screen and (min-width: 1200px) {
-            width: 300px;
-        }
-        @media screen and (max-width: 575.98px) {
-            width: 100%;
-        }
-    }
-
-    @media screen and (max-width: 575.98px) {
-        .h5 {
-            font-size: 10pt !important;
-        }
-
-        .learn-head--right {
-            font-size: 10pt;
-            margin-bottom: 20px;
-            text-align: center;
-        }
-
-        .container-fluid.result-learn{
-            font-size: 11pt;
-        }
-    }
-    .image_captcha {
-        height: 40px !important;
-    }
-
-    @media screen and (min-width: 575.98px) and (max-width: 1200px) {
-        .image_captcha {
-            height: 32px !important;
-        }
-    }
-
-    .form-row .txtCaptcha.form-control {
-        width: 140px;
-        @media screen and (min-width: 575.98px) and (max-width: 1200px) {
-            width: 80px;
-        }
-    }
-
-    .cloudflare_style {
-        width: 100% !important;
-        @media screen and (min-width: 1200px) {
-            width: 200px !important;
-            height: 60px !important;
-        }
-        @media screen and (max-width: 575.98px) {
-            width: 100% !important;
-        }
-    }
-
-    #reset-password-popup {
-        width: 95%;
-        @media screen and (max-width: 720px) {
-            width: 95%;
-            #txtCaptcha_reset_pass {
-                width: 172px;
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NSDN Support Hub - CSKH Nhịp Sống Đồng Nai</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Cloudflare Turnstile (Chống Bot) -->
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eef6ff',
+              100: '#d9ebff',
+              500: '#2563eb',
+              600: '#1d4ed8',
+              700: '#1e40af',
             }
+          }
         }
-        @media screen and (min-width: 721px) {
-            width: 600px;
-        }
+      }
     }
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap');
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+    }
+    .glass {
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+    .dark .glass {
+      background: rgba(15, 23, 42, 0.78);
+    }
+    .typing-dot {
+      animation: typing 1.4s infinite ease-in-out both;
+    }
+    .typing-dot:nth-child(1) { animation-delay: -0.32s; }
+    .typing-dot:nth-child(2) { animation-delay: -0.16s; }
+    @keyframes typing {
+      0%, 80%, 100% { transform: scale(0.6); opacity: 0.4; }
+      40% { transform: scale(1); opacity: 1; }
+    }
+    .scrollbar-thin::-webkit-scrollbar { width: 6px; }
+    .scrollbar-thin::-webkit-scrollbar-thumb {
+      background-color: rgba(148, 163, 184, 0.45);
+      border-radius: 9999px;
+    }
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); opacity: 0.8; }
+      70% { transform: scale(1.25); opacity: 0; }
+      100% { transform: scale(0.95); opacity: 0; }
+    }
+    .pulse-ring {
+      animation: pulseRing 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-sky-50 via-indigo-50 to-purple-50 dark:from-slate-950 dark:via-slate-900 dark:to-indigo-950 text-slate-800 dark:text-slate-100 transition-colors duration-300">
 
-    #popup-for-connect {
-        width: 95%;
-        @media screen and (max-width: 720px) {
-            width: 95%;
-            #txtCaptcha_reset_pass {
-                width: 172px;
-            }
-        }
-        @media screen and (min-width: 721px) {
-            width: 600px;
-        }
-    }
+  <!-- Cloudflare Turnstile Security Gate -->
+  <div id="turnstileGate" class="fixed inset-0 z-[60] bg-slate-950/70 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="w-full max-w-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-3xl p-6 shadow-2xl text-center">
+      <div class="w-14 h-14 mx-auto mb-3 rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-600 text-white flex items-center justify-center text-2xl shadow-md">
+        <i class="fa-solid fa-shield-halved"></i>
+      </div>
+      <h2 class="font-bold text-lg text-slate-800 dark:text-slate-100">Xác minh bảo mật NSDN</h2>
+      <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 mb-5">
+        Vui lòng hoàn tất bước kiểm tra chống bot để bắt đầu trò chuyện với CSKH Nhịp Sống Đồng Nai.
+      </p>
 
-    input[type=number]::-webkit-outer-spin-button,
-    input[type=number]::-webkit-inner-spin-button,
-    input[type=number]::-webkit-clear-button {
-        -webkit-appearance: none;
-        margin: 0;
-    }
-    input[type=number] {
-        -moz-appearance: textfield;
-    }
-    ::-webkit-scrollbar {
-        width: 10px;
-    }
-    ::-webkit-scrollbar-track {
-        background: white;
-        border-radius: 20px;
-    }
-    ::-webkit-scrollbar-thumb {
-        background: gray;
-        border-radius: 20px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-        background: black;
-    }
-</style>
-<div class="container-fluid header">
-    <img src="page/assets/imgs/Rectangle 2688.png" class="header-img" />
-    <div class="header-limit">
-        <a href="/kqht">
-            <img src="page/assets/imgs/Group.png" class="header-img-children" />
-        </a>
-        <div class="media infor d-md-flex justify-content-center align-items-center">
-            <img src="page/assets/imgs/avatar_new.png" style="border-radius: 50px;" height="50" width="50" class="align-self-center mr-3" alt="...">
-            <div class="media-body d-none d-md-flex flex-column justify-content-center infor-title ">
-                <span class="mt-0">Xin chào PHHS,</span>
-                <span class="mt-0">Con Lê Gia Bảo</span>
+      <!-- Widget Turnstile (CHỈ DÙNG SITE KEY) -->
+      <div class="flex justify-center min-h-[68px]">
+        <div
+          id="cfTurnstileWidget"
+          class="cf-turnstile"
+          data-sitekey="0x4AAAAAAHKoxK27tJ7SsGp2"
+          data-theme="auto"
+          data-callback="onTurnstileSuccess"
+          data-expired-callback="onTurnstileExpired"
+          data-error-callback="onTurnstileError"
+        ></div>
+      </div>
+
+      <p id="turnstileStatus" class="text-xs text-slate-500 dark:text-slate-400 mt-3">
+        Đang kiểm tra trình duyệt...
+      </p>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto p-3 md:p-5 h-screen flex flex-col">
+    <!-- Top Navbar -->
+    <header class="glass border border-white/60 dark:border-slate-700/60 rounded-2xl px-4 py-3 flex items-center justify-between shadow-sm mb-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 via-indigo-600 to-purple-600 flex items-center justify-center text-white shadow-md">
+          <i class="fa-solid fa-headset text-lg"></i>
+        </div>
+        <div>
+          <h1 class="font-bold text-base md:text-lg leading-tight bg-gradient-to-r from-blue-700 to-purple-600 dark:from-sky-400 dark:to-purple-400 bg-clip-text text-transparent">
+            NSDN Support Hub
+          </h1>
+          <p class="text-xs text-slate-500 dark:text-slate-400 flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span>
+            Nhịp Sống Đồng Nai • Hỗ trợ 24/7
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button id="btnCallTop" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-medium flex items-center gap-2 shadow-sm transition">
+          <i class="fa-solid fa-phone-volume"></i>
+          <span class="hidden sm:inline">Gọi điện AI</span>
+        </button>
+        <button id="btnTheme" title="Đổi giao diện Sáng/Tối" class="w-9 h-9 rounded-xl bg-slate-200/70 dark:bg-slate-800 hover:bg-slate-300/70 dark:hover:bg-slate-700 flex items-center justify-center transition">
+          <i class="fa-solid fa-moon dark:hidden text-slate-700"></i>
+          <i class="fa-solid fa-sun hidden dark:inline text-amber-400"></i>
+        </button>
+        <button id="btnExport" title="Xuất lịch sử chat (.txt)" class="w-9 h-9 rounded-xl bg-slate-200/70 dark:bg-slate-800 hover:bg-slate-300/70 dark:hover:bg-slate-700 flex items-center justify-center transition">
+          <i class="fa-solid fa-download text-slate-700 dark:text-slate-200"></i>
+        </button>
+        <button id="btnSettings" title="Cài đặt API & Giọng nói" class="w-9 h-9 rounded-xl bg-slate-200/70 dark:bg-slate-800 hover:bg-slate-300/70 dark:hover:bg-slate-700 flex items-center justify-center transition">
+          <i class="fa-solid fa-gear text-slate-700 dark:text-slate-200"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="flex-1 flex gap-3 min-h-0">
+      <!-- Sidebar -->
+      <aside class="hidden lg:flex w-80 flex-col gap-3">
+        <!-- Active Agent Card -->
+        <div class="glass border border-white/60 dark:border-slate-700/60 rounded-2xl p-4 shadow-sm">
+          <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">Đang kết nối với</p>
+          <div class="flex items-center gap-3">
+            <div id="sidebarAvatar" class="w-12 h-12 rounded-2xl bg-gradient-to-br from-blue-500 to-indigo-600 text-white flex items-center justify-center text-xl shadow-md">
+              <i class="fa-solid fa-robot"></i>
             </div>
-            <div class="btn-group">
-                <button type="button" class="dropdown-infor" data-toggle="dropdown" aria-expanded="false">
-                    <img class="infor-triangle" src="page/assets/imgs/triangle-down 1.png" alt="">
-                </button>
-                <div class="dropdown-menu dropdown-menu-right dropdown-infor-position">
-
-                    <button class="dropdown-item" onclick="location.href='https://tracuu.vnedu.vn/kqht/?call=auth.logout&continue=aHR0cHM6Ly90cmFjdXUudm5lZHUudm46ODAva3FodC8='" type="link">Đăng xuất</button>
-                </div>
+            <div>
+              <h2 id="sidebarAgentName" class="font-bold text-sm">Bot AI Trợ Lý NSDN</h2>
+              <p id="sidebarAgentRole" class="text-xs text-slate-500 dark:text-slate-400">Trả lời tự động • Giọng Kore</p>
             </div>
+          </div>
+
+          <div class="mt-4 flex flex-col gap-2">
+            <button id="btnTransferSidebar" class="w-full py-2 px-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold flex items-center justify-center gap-2 transition shadow-sm">
+              <i class="fa-solid fa-user-headset"></i>
+              Gặp Chuyên viên Minh Anh
+            </button>
+            <button id="btnBackToBotSidebar" class="hidden w-full py-2 px-3 rounded-xl bg-slate-200 dark:bg-slate-700 hover:bg-slate-300 dark:hover:bg-slate-600 text-xs font-semibold flex items-center justify-center gap-2 transition">
+              <i class="fa-solid fa-robot"></i>
+              Quay lại Bot AI
+            </button>
+          </div>
         </div>
-    </div>
-</div>
-<div id="hdsd_qa" class="floating-box">
-    <div class="floating-item hdsd_icon">
-        <img id="hdsd_popup" src="page/assets/imgs/hdsd_icon.png" title="Hiển thị trang hướng dẫn sử dụng" />
-    </div>
-    <div class="floating-item hoidap_icon">
-        <img id="hoidap_popup" src="page/assets/imgs/hoidap_icon.png" title="Hiển thị trang hỏi đáp" />
-    </div>
-</div>
 
-<!-- Popup Hướng dẫn sử dụng -->
-<div id="hdsdModal" class="modal">
-    <div class="modal-content">
-        <div><style>
-    .qa_style {
-        padding-left: 20px;
-        color: blue;
-    }
-    .hdsd_template h2,
-    .hdsd_template h4 {
-        font-weight: bold;
-    }
-    .hdsd_template {
-        padding: 40px 100px !important;
-        overflow-y: auto !important;
-    }
-    @media (max-width: 768px) {
-        .hdsd_template {
-            padding: 20px !important;
-            font-size: 11pt;
-        }
-        .hdsd_template h4 {
-            font-size: 12pt;
-        }
-        .hdsd_template h2 {
-            font-size: 14pt;
-        }
-    }
-    @media (min-width: 769px) and (max-width: 1400px) {
-        .hdsd_template {
-            padding: 20px 60px !important;
-            font-size: 13pt;
-        }
-    }
-</style>
-<span class="close" id="closeHDSD" style="height: 40px; width: 20px;">&times;</span>
-<div id="hdsd_thongbao">
-    <div class="container-fluid result-learn">
-        <div class="result-learn-body hdsd_template">
-            <h2 id="huong_dan_su_dung_scroll_vi_tri">Hướng dẫn tra cứu trên Website tra cứu</h2>
-            <div>Để có thể tra cứu, PHHS cần  đăng ký sử dụng dịch vụ</div>
-            <h4>A. Đăng ký dịch vụ:</h4>
-            <div>PHHS Liên hệ với nhà trường hoặc GVCN để được hướng dẫn đăng ký dịch vụ.</div>
-            <h4>B. Tra cứu KQHT</h4>
-            <div>Sau khi đã đăng ký dịch vụ thành công, vào thời điểm nhà trường cho phép công bố điểm trên website thì PHHS có thể tra cứu kết quả học tập trên website</div>
-            <h4>1. Tra cứu trên website bằng số điện thoại:</h4>
-            <ul>
-                <li>Mở trình duyệt website (FireFox, Chrome) truy cập vào địa chỉ: <a target="_blank" href="https://tracuu.vnedu.vn/">tracuu.vnedu.vn</a></li>
-                <li>Điền các thông tin của học sinh vào form tra cứu</li>
-                <li>Bấm nút <button type="button" class="btn btn-primary">Tra cứu</button></li>
-            </ul>
-            <div><img style="width: 100%; text-align: center; padding-bottom: 20px;" src="page/assets/imgs/anh1.jpg"></div>
-            <h4>2. Tra cứu trên website bằng tài khoản vnEdu Connect:</h4>
-            <ul>
-                <li>Mở trình duyệt website (FireFox, Chrome) truy cập vào địa chỉ: <a target="_blank" href="https://tracuu.vnedu.vn/kqht">tracuu.vnedu.vn/kqht</a></li>
-                <li>Đăng nhập tài khoản vnEdu Connect của PHHS</li>
-            </ul>
-            <div><img style="width: 100%; text-align: center; padding-bottom: 40px;" src="page/assets/imgs/anh2.jpg"></div>
-            <ul>
-                <li>Lựa chọn con muốn xem KQHT</li>
-            </ul>
-            <div><img style="width: 100%; text-align: center; padding-bottom: 20px;" src="page/assets/imgs/anh3.jpg"></div>
+        <!-- FAQ Suggestions -->
+        <div class="glass border border-white/60 dark:border-slate-700/60 rounded-2xl p-4 shadow-sm flex-1 overflow-y-auto scrollbar-thin">
+          <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">Câu hỏi nhanh</p>
+          <div class="flex flex-col gap-2" id="faqList">
+            <button class="faq-btn text-left text-xs p-3 rounded-xl bg-white/70 dark:bg-slate-800/70 hover:bg-blue-50 dark:hover:bg-slate-700 border border-slate-200/70 dark:border-slate-700 transition">
+              Cách đăng nhập Nhịp Sống Đồng Nai bằng Google?
+            </button>
+            <button class="faq-btn text-left text-xs p-3 rounded-xl bg-white/70 dark:bg-slate-800/70 hover:bg-blue-50 dark:hover:bg-slate-700 border border-slate-200/70 dark:border-slate-700 transition">
+              Bài viết của mình bị kiểm duyệt thì phải làm sao?
+            </button>
+            <button class="faq-btn text-left text-xs p-3 rounded-xl bg-white/70 dark:bg-slate-800/70 hover:bg-blue-50 dark:hover:bg-slate-700 border border-slate-200/70 dark:border-slate-700 transition">
+              Làm sao để liên hệ quản trị viên NSDN?
+            </button>
+            <button class="faq-btn text-left text-xs p-3 rounded-xl bg-white/70 dark:bg-slate-800/70 hover:bg-blue-50 dark:hover:bg-slate-700 border border-slate-200/70 dark:border-slate-700 transition">
+              Chuyển máy cho tôi gặp hỗ trợ viên nhé!
+            </button>
+          </div>
+
+          <hr class="my-4 border-slate-200 dark:border-slate-700" />
+          <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Đánh giá phiên hỗ trợ</p>
+          <div class="flex items-center gap-1.5" id="ratingStars">
+            <button data-star="1" class="star-btn text-slate-300 dark:text-slate-600 text-lg hover:scale-110 transition"><i class="fa-solid fa-star"></i></button>
+            <button data-star="2" class="star-btn text-slate-300 dark:text-slate-600 text-lg hover:scale-110 transition"><i class="fa-solid fa-star"></i></button>
+            <button data-star="3" class="star-btn text-slate-300 dark:text-slate-600 text-lg hover:scale-110 transition"><i class="fa-solid fa-star"></i></button>
+            <button data-star="4" class="star-btn text-slate-300 dark:text-slate-600 text-lg hover:scale-110 transition"><i class="fa-solid fa-star"></i></button>
+            <button data-star="5" class="star-btn text-slate-300 dark:text-slate-600 text-lg hover:scale-110 transition"><i class="fa-solid fa-star"></i></button>
+          </div>
+          <p id="ratingMsg" class="text-xs text-emerald-600 dark:text-emerald-400 mt-1.5 hidden">Cảm ơn bạn đã đánh giá!</p>
         </div>
-    </div>
-</div>
-</div>
-    </div>
-</div>
+      </aside>
 
-<!-- Popup Hỏi đáp -->
-<div id="hoidapModal" class="modal">
-    <div class="modal-content">
-        <div><style>
-    .qa_style {
-        padding-left: 20px;
-        color: blue;
-    }
-    .hoidap_template h2,
-    .hoidap_template h4 {
-        font-weight: bold;
-    }
-    .hoidap_template {
-        padding: 40px 100px !important;
-        font-size: 14pt;
-    }
-    @media (max-width: 768px) {
-        .hoidap_template {
-            padding: 20px !important;
-            font-size: 11pt;
-        }
-        .hoidap_template h4 {
-            font-size: 12pt;
-        }
-        .hoidap_template h2 {
-            font-size: 14pt;
-        }
-    }
-    @media (min-width: 769px) and (max-width: 1400px) {
-        .hoidap_template {
-            padding: 20px 60px !important;
-            font-size: 13pt;
-        }
-    }
-</style>
-<span class="close" id="closeHoiDap" style="height: 40px; width: 20px;">&times;</span>
-<div id="hdsd_thongbao">
-    <div class="container-fluid result-learn">
-        <div class="result-learn-body hoidap_template">
-            <h4>C. Q&A:</h4>
-            <div class="qa_style">1. Tôi quên mật khẩu tra cứu thì có thể lấy lại bằng cách nào?</div>
-            <div>=> PHHS vui lòng liên hệ nhà trường hoặc GVCN để lấy lại mật khẩu, hoặc sử dụng số điện thoại đã đăng ký tra cứu với nhà trường nhắn tin đến <span style="font-weight: bold;">8099 (1000 VNĐ/SMS)</span> với nội dung: <span style="font-weight: bold;">VNEDU MK</span></div>
-            
-            
-            <div class="qa_style">2. Tôi đã nhập đầy đủ và đúng các thông tin tra cứu nhưng màn hình hiện thông báo nhà trường không cho phép tra cứu/đã khóa tra cứu?</div>
-            <div>=> Nhà trường đã khóa chức năng tra cứu KQHT trên web, PHHS vui lòng liên hệ nhà trường để biết thêm thông tin chi tiết</div>
-            <div class="qa_style">3. Tôi đã nhập thông tin tra cứu nhưng không xem được thông tin?</div>
-            <div>=> Vui lòng kiểm tra lại thông tin đã nhập như Mật khẩu, Mã captcha đã chính xác hay chưa</div>
-            <div class="qa_style">4. Tôi có nhiều con cùng sử dụng 1 số điện thoại đăng ký dịch vụ, làm sao để tra cứu được KQHT của từng con?</div>
-            <div>=> Để tra cứu kết quả của các con, phụ huynh nhập số điện thoại, mật khẩu đăng nhập đã đăng ký dịch vụ sau đó điền đầy đủ các thông tin họ tên của con và bấm nút Tra cứu.<br>Nếu đang tra cứu cho một con và muốn tra cứu kết quả của con khác, phụ huynh nhập lại các thông tin của con và bấm nút tra cứu để thực hiện.</div>
+      <!-- Chat Area -->
+      <main class="flex-1 glass border border-white/60 dark:border-slate-700/60 rounded-2xl shadow-sm flex flex-col min-w-0 overflow-hidden">
+        <!-- Mobile Status Bar -->
+        <div class="lg:hidden px-4 py-2 border-b border-slate-200/70 dark:border-slate-700/70 flex items-center justify-between bg-white/40 dark:bg-slate-900/40">
+          <div class="flex items-center gap-2 text-xs font-semibold">
+            <span id="mobileDot" class="w-2 h-2 rounded-full bg-blue-500"></span>
+            <span id="mobileAgentName">Bot AI Trợ Lý NSDN</span>
+          </div>
+          <button id="btnTransferMobile" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">
+            Chuyển hỗ trợ viên
+          </button>
         </div>
-    </div>
-</div></div>
-    </div>
-</div>
-<script>
-    var hdsdModal = document.getElementById("hdsdModal");
-    var hoidapModal = document.getElementById("hoidapModal");
-    var closeHDSD = document.getElementById("closeHDSD");
-    var closeHoiDap = document.getElementById("closeHoiDap");
-    document.getElementById("hdsd_popup").onclick = function() {
-        hdsdModal.style.display = "block";
-    }
-    document.getElementById("hoidap_popup").onclick = function() {
-        hoidapModal.style.display = "block";
-    }
-    closeHDSD.onclick = function() {
-        hdsdModal.style.display = "none";
-    }
-    closeHoiDap.onclick = function() {
-        hoidapModal.style.display = "none";
-    }
-    window.onclick = function(event) {
-        if (event.target == hdsdModal) {
-            hdsdModal.style.display = "none";
-        }
-        if (event.target == hoidapModal) {
-            hoidapModal.style.display = "none";
-        }
-    }
 
-    const image = document.getElementById('hdsd_popup');
-    image.addEventListener('mouseover', function() {
-        this.src = 'page/assets/imgs/hdsd_icon_hover.png';
-    });
-    image.addEventListener('mouseout', function() {
-        this.src = 'page/assets/imgs/hdsd_icon.png';
-    });
+        <!-- Messages -->
+        <div id="chatMessages" class="flex-1 overflow-y-auto p-4 md:p-6 space-y-4 scrollbar-thin"></div>
 
-    const image1 = document.getElementById('hoidap_popup');
-    image1.addEventListener('mouseover', function() {
-        this.src = 'page/assets/imgs/hoidap_icon_hover.png';
-    });
-    image1.addEventListener('mouseout', function() {
-        this.src = 'page/assets/imgs/hoidap_icon.png';
-    });
-</script>
-<div class="container-fluid header-students no-hover" style="text-align: center;">
-            <a href="#" data-ma-hoc-sinh="1801701604" class="header-student--wrap header-student-active ">
-            <span class="header-student--name" style="margin: 0 10px;" >Lê Gia Bảo - 9 A<br><span style="font-weight: normal; font-size: 10pt;">Trường TH&THCS Minh Thành</span></span>
-        </a>
-            <a href="#" data-ma-hoc-sinh="2006080074" class="header-student--wrap  ">
-            <span class="header-student--name" style="margin: 0 10px;" >Lê Đăng Khoa - 7 A<br><span style="font-weight: normal; font-size: 10pt;">Trường TH&THCS Minh Thành</span></span>
-        </a>
-    </div><div class="container-fluid result-learn">
-    <div class="result-learn-body">
-      <div class="result-learn--header d-md-flex justify-content-between  align-items-center">
-        <div class=" d-flex learn-head--left justify-content-center  align-items-center">
-          <p class="h5">Kết quả học tập: Con Lê Gia Bảo - 9 A</p>
+        <!-- Quick Chips -->
+        <div class="px-4 py-2 flex gap-2 overflow-x-auto scrollbar-thin border-t border-slate-200/50 dark:border-slate-700/50">
+          <button class="chip-btn shrink-0 text-xs px-3 py-1.5 rounded-full bg-blue-50 dark:bg-slate-800 hover:bg-blue-100 dark:hover:bg-slate-700 text-blue-700 dark:text-sky-300 border border-blue-200/60 dark:border-slate-700 transition">
+            Hướng dẫn sử dụng
+          </button>
+          <button class="chip-btn shrink-0 text-xs px-3 py-1.5 rounded-full bg-blue-50 dark:bg-slate-800 hover:bg-blue-100 dark:hover:bg-slate-700 text-blue-700 dark:text-sky-300 border border-blue-200/60 dark:border-slate-700 transition">
+            Báo lỗi kỹ thuật
+          </button>
+          <button class="chip-btn shrink-0 text-xs px-3 py-1.5 rounded-full bg-purple-50 dark:bg-slate-800 hover:bg-purple-100 dark:hover:bg-slate-700 text-purple-700 dark:text-purple-300 border border-purple-200/60 dark:border-slate-700 transition">
+            Chuyển đến hỗ trợ viên
+          </button>
+          <button id="btnClearChat" class="shrink-0 text-xs px-3 py-1.5 rounded-full bg-rose-50 dark:bg-slate-800 hover:bg-rose-100 dark:hover:bg-slate-700 text-rose-600 dark:text-rose-400 border border-rose-200/60 dark:border-slate-700 transition">
+            <i class="fa-regular fa-trash-can mr-1"></i> Xóa chat
+          </button>
         </div>
-        <div  class=" d-md-flex  learn-head--right justify-content-center  align-items-center">
-          <form class="">
-            <input type="hidden" type="text" name="ma_hoc_sinh" value="1801701604" />
-            <label class="my-1 mr-2">Năm học</label>
-            <select name="nam_hoc" class="custom-select-dat mr-sm-2" id="select_nam_hoc" onchange="reloadPage();">
-<option value="2026" selected="selected" class="custom-select-dat mr-sm-2 option" id="select_nam_hoc-0">2026-2027</option>
-<option value="2025" class="custom-select-dat mr-sm-2 option" id="select_nam_hoc-1">2025-2026</option>
-<option value="2024" class="custom-select-dat mr-sm-2 option" id="select_nam_hoc-2">2024-2025</option>
-<option value="2023" class="custom-select-dat mr-sm-2 option" id="select_nam_hoc-3">2023-2024</option>
-<option value="2022" class="custom-select-dat mr-sm-2 option" id="select_nam_hoc-4">2022-2023</option>
-<option value="2021" class="custom-select-dat mr-sm-2 option" id="select_nam_hoc-5">2021-2022</option>
-<option value="2020" class="custom-select-dat mr-sm-2 option" id="select_nam_hoc-6">2020-2021</option>
-<option value="2019" class="custom-select-dat mr-sm-2 option" id="select_nam_hoc-7">2019-2020</option>
-<option value="2018" class="custom-select-dat mr-sm-2 option" id="select_nam_hoc-8">2018-2019</option>
-</select>
 
-            <label class="my-1 mr-2">Học kỳ</label>
-            <select name="hoc_ky" class="custom-select-dat mr-sm-2" id="select_hoc_ky" onchange="reloadPage();">
-<option value="1" selected="selected" class="custom-select-dat mr-sm-2 option" id="select_hoc_ky-0">Học kỳ 1</option>
-</select>
-
-
-            <button type="submit" hidden="true" id="submit_reload_page" class="btn btn-primary my-1">Xem Điểm</button>
-
+        <!-- Input Box -->
+        <div class="p-3 md:p-4 bg-white/50 dark:bg-slate-900/50 border-t border-slate-200/70 dark:border-slate-700/70">
+          <form id="chatForm" class="flex items-center gap-2">
+            <button type="button" id="btnMicInput" title="Nhập bằng giọng nói" class="w-11 h-11 rounded-xl bg-slate-200/80 dark:bg-slate-800 hover:bg-slate-300 dark:hover:bg-slate-700 flex items-center justify-center transition shrink-0">
+              <i class="fa-solid fa-microphone text-slate-700 dark:text-slate-200"></i>
+            </button>
+            <input
+              id="userInput"
+              type="text"
+              placeholder="Nhập câu hỏi của bạn... (gõ 'chuyển đến hỗ trợ viên' để gặp CSKH)"
+              class="flex-1 h-11 px-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm"
+            />
+            <button type="submit" class="h-11 px-5 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-medium text-sm flex items-center gap-2 shadow-md transition shrink-0">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span class="hidden sm:inline">Gửi</span>
+            </button>
           </form>
         </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Voice Call Modal -->
+  <div id="callModal" class="hidden fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="w-full max-w-md bg-slate-900 border border-slate-700/80 rounded-3xl p-6 text-white shadow-2xl flex flex-col items-center relative overflow-hidden">
+      <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-blue-500 via-purple-500 to-emerald-500"></div>
+
+      <span id="callStatusBadge" class="text-xs px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 mb-4">
+        Đang kết nối...
+      </span>
+
+      <div class="relative mb-4">
+        <div class="pulse-ring absolute inset-0 rounded-full bg-blue-500/40"></div>
+        <div id="callAvatar" class="relative w-24 h-24 rounded-full bg-gradient-to-tr from-blue-600 to-purple-600 flex items-center justify-center text-4xl shadow-lg">
+          <i class="fa-solid fa-robot"></i>
+        </div>
       </div>
-  <div class="result-learn-margin">
-    <div class="deligence">
-      <div class="row">
-        <div class="col-lg-6 col-md-12 col-sm-12">
-          <div class="media">
-            <img src="page/assets/imgs/diligence.png" class="align-self-center mr-3" alt="...">
-            <div class="media-body deligence-body">
-              <span class="mt-0">CHUYÊN CẦN</span>
-            </div>
-          </div>
 
-          <div class="deligence-content row d-sm-flex d-md-flex flexm-md-row d-md-custom">
-            <div class="col-md-5 col-sm-12 col-lg-4 deligence-first d-flex justify-content-between align-items-center">
-              <span class="text-body">Nghỉ có phép</span>
-              <div class="d-flex deligence-first-quantity justify-content-center align-items-center">
-                <span>1</span>
-                <span>buổi</span>
-              </div>
-            </div>
-            <div class="col-md-5 col-sm-12 col-lg-4 deligence-last d-flex justify-content-between align-items-center">
-              <span class="text-body">Nghỉ không phép</span>
-              <div class="d-flex deligence-last-quantity justify-content-center align-items-center">
-                <span>0</span>
-                <span>buổi</span>
-              </div>
-            </div>
-          </div>
+      <h3 id="callAgentName" class="text-xl font-bold">Bot AI Trợ Lý NSDN</h3>
+      <p id="callTimer" class="text-sm text-slate-400 font-mono mt-1">00:00</p>
 
-          <div class="deligence-content row d-sm-flex d-md-flex flexm-md-row d-custom">
-            <div class="col-md col-sm-12 col-lg deligence-first d-flex flex-column">
-              <span class="text-body mb-8">Nghỉ có phép</span>
-              <div class="d-flex deligence-first-quantity ml-20 align-items-center custom-chuyen-can">
-                <span>1</span>
-                <span>buổi</span>
-              </div>
-            </div>
-            <div class="col-md col-sm-12 col-lg deligence-last d-flex flex-column">
-              <span class="text-body mb-8">Nghỉ không phép</span>
-              <div class="d-flex deligence-last-quantity ml-20 align-items-center custom-chuyen-can">
-                <span>0</span>
-                <span>buổi</span>
-              </div>
-            </div>
-          </div>
-        </div>
+      <!-- Visualizer Canvas -->
+      <canvas id="visualizer" width="320" height="72" class="w-full h-18 my-4 rounded-xl bg-slate-800/50"></canvas>
 
-        <div class="col-lg-6 col-md-12 col-sm-12 praise-mt">
-          <div class="media">
-            <img src="page/assets/imgs/book.png" class="align-self-center mr-3" alt="...">
-            <div class="media-body deligence-body">
-              <span class="mt-0">TỔNG KẾT</span>
-            </div>
-          </div>
-          <div class="deligence-content praise-content summary-content row d-sm-flex d-md-flex flexm-md-row align-items-center">
-            <div class="col-md col-sm-12 col-lg d-flex flex-row praise-cup">
-              <img src="page/assets/imgs/hat.png" alt="" />
-              <div class="praise d-flex flex-column ml-20 justify-content-center">
-                <span>Kết quả học tập</span>
-                <p>Chưa tính</p>
-              </div>
-            </div>
-            <div class="col-md col-sm-12 col-lg d-flex flex-row praise-cup">
-              <img src="page/assets/imgs/hat-start.png" alt="" />
-              <div class="praise d-flex flex-column ml-20 justify-content-center">
-                <span>Kết quả rèn luyện</span>
-                <p>Chưa xét</p>
-              </div>
-            </div>
-          </div>
-        </div>
+      <p id="callTranscript" class="text-xs text-slate-300 text-center min-h-[36px] px-2">
+        Nhấn Micro để nói chuyện hoặc chờ phản hồi...
+      </p>
+
+      <div class="flex items-center gap-3 mt-6">
+        <button id="btnCallMute" title="Bật/Tắt Micro" class="w-12 h-12 rounded-full bg-slate-800 hover:bg-slate-700 flex items-center justify-center text-lg transition">
+          <i class="fa-solid fa-microphone"></i>
+        </button>
+        <button id="btnCallTransfer" title="Chuyển gặp Chuyên viên Minh Anh" class="px-4 h-12 rounded-full bg-indigo-600 hover:bg-indigo-700 text-xs font-semibold flex items-center gap-2 transition">
+          <i class="fa-solid fa-user-headset"></i>
+          Chuyển CSKH
+        </button>
+        <button id="btnCallEnd" title="Kết thúc cuộc gọi" class="w-14 h-14 rounded-full bg-rose-600 hover:bg-rose-700 flex items-center justify-center text-xl shadow-lg transition">
+          <i class="fa-solid fa-phone-slash"></i>
+        </button>
       </div>
     </div>
+  </div>
 
-    <div class="table-point">
-      <div class="media">
-        <img src="page/assets/imgs/table-point.png" class="align-self-center mr-3" alt="...">
-        <div class="media-body deligence-body">
-          <span class="mt-0">BẢNG ĐIỂM</span>
-        </div>
+  <!-- Settings Modal -->
+  <div id="settingsModal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 shadow-2xl">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="font-bold text-lg flex items-center gap-2">
+          <i class="fa-solid fa-sliders text-blue-600"></i> Cài đặt NSDN Support
+        </h3>
+        <button id="btnCloseSettings" class="w-8 h-8 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
       </div>
 
-      <div class="table-point-content">
-        <p class="evaluate-title">ĐÁNH GIÁ BẰNG NHẬN XÉT KẾT HỢP ĐIỂM SỐ</p>
-                                                                                                                                                                                        <table class="table table-striped">
-          <thead class="row table-point-display">
-          <tr>
-            <th style="width:20%;">Môn học</th>
-            <th style="width:22%;"><span class="nhan-dai">Đánh giá thường xuyên</span><span class="nhan-ngan">ĐGTX</span></th>
-            <th style="width:6%;" class="text-center"><span class="nhan-dai">Giữa kỳ</span><span class="nhan-ngan">GK</span></th>
-            <th style="width:6%;" class="text-center"><span class="nhan-dai">Cuối kỳ</span><span class="nhan-ngan">CK</span></th>
-            <th style="width:6%;" class="text-center">TBM</th>
-                        <th><span class="nhan-dai">Nhận xét của giáo viên</span><span class="nhan-ngan">Nhận xét</span></th>
-          </tr>
-          </thead>
-          <tbody>
-                    <tr>
-            <th scope="row">Toán học</th>
-            <td class="d-md-flex">
-                                          <p>7</p>
-                                                        <p>8</p>
-                                                        <p>7</p>
-                                                        <p>9</p>
-                                        </td>
-            <th class="text-center">
-                                          <span class="border-custom">9.5</span>
-                                        </th>
+      <div class="space-y-4 text-sm">
+        <div>
+          <label class="block font-medium mb-1">Gemini API Key</label>
+          <input id="inputApiKey" type="text" placeholder="Dán Gemini API Key của bạn..." class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-600 focus:outline-none focus:ring-2 focus:ring-blue-500 font-mono text-xs" />
+          <p class="text-xs text-slate-400 mt-1">Key được lưu sẵn trong biến DEFAULT_API_KEY của code hoặc localStorage.</p>
+        </div>
 
-                        <th class="text-center"></th>
-            
-                        <th class="text-center"></th>
-            
-                        <td></td>
-          </tr>
-                    <tr>
-            <th scope="row">Lịch sử và Địa lí</th>
-            <td class="d-md-flex">
-                                          <p>7</p>
-                                                        <p>7</p>
-                                                        <p>8</p>
-                                                        <p>8</p>
-                                        </td>
-            <th class="text-center">
-                                          <span class="border-custom">9.8</span>
-                                        </th>
+        <div>
+          <label class="block font-medium mb-1">Giọng Chuyên viên Minh Anh (Gemini TTS)</label>
+          <select id="selectHumanVoice" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-600 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <option value="Aoede">Aoede (Ấm áp, tự nhiên - Khuyên dùng)</option>
+            <option value="Zephyr">Zephyr (Nhẹ nhàng, tươi sáng)</option>
+            <option value="Puck">Puck (Năng động, thân thiện)</option>
+          </select>
+        </div>
 
-                        <th class="text-center"></th>
-            
-                        <th class="text-center"></th>
-            
-                        <td></td>
-          </tr>
-                    <tr>
-            <th scope="row">Khoa học tự nhiên</th>
-            <td class="d-md-flex">
-                                          <p>10</p>
-                                                        <p>10</p>
-                                                        <p>10</p>
-                                                        <p>10</p>
-                                        </td>
-            <th class="text-center">
-                                          <span class="border-custom">8.3</span>
-                                        </th>
+        <label class="flex items-center gap-2 cursor-pointer">
+          <input id="checkAutoTTS" type="checkbox" checked class="w-4 h-4 rounded text-blue-600" />
+          <span>Tự động đọc câu trả lời bằng giọng AI</span>
+        </label>
 
-                        <th class="text-center"></th>
-            
-                        <th class="text-center"></th>
-            
-                        <td></td>
-          </tr>
-                    <tr>
-            <th scope="row">Tin học</th>
-            <td class="d-md-flex">
-                                          <p>8</p>
-                                                        <p>6</p>
-                                        </td>
-            <th class="text-center">
-                                          <span class="border-custom">8.5</span>
-                                        </th>
-
-                        <th class="text-center"></th>
-            
-                        <th class="text-center"></th>
-            
-                        <td></td>
-          </tr>
-                    <tr>
-            <th scope="row">Ngữ văn</th>
-            <td class="d-md-flex">
-                                          <p>7</p>
-                                                        <p>9</p>
-                                                        <p>10</p>
-                                                        <p>7</p>
-                                        </td>
-            <th class="text-center">
-                                          <span class="border-custom">8</span>
-                                        </th>
-
-                        <th class="text-center"></th>
-            
-                        <th class="text-center"></th>
-            
-                        <td></td>
-          </tr>
-                    <tr>
-            <th scope="row">Ngoại ngữ</th>
-            <td class="d-md-flex">
-                                          <p>6.5</p>
-                                                        <p>9</p>
-                                                        <p>8.5</p>
-                                                        <p>5</p>
-                                        </td>
-            <th class="text-center">
-                                          <span class="border-custom">6.2</span>
-                                        </th>
-
-                        <th class="text-center"></th>
-            
-                        <th class="text-center"></th>
-            
-                        <td></td>
-          </tr>
-                    <tr>
-            <th scope="row">GDCD</th>
-            <td class="d-md-flex">
-                                          <p>9</p>
-                                                        <p>9</p>
-                                        </td>
-            <th class="text-center">
-                                          <span class="border-custom">8.8</span>
-                                        </th>
-
-                        <th class="text-center"></th>
-            
-                        <th class="text-center"></th>
-            
-                        <td></td>
-          </tr>
-                    <tr>
-            <th scope="row">Công nghệ</th>
-            <td class="d-md-flex">
-                                          <p>9</p>
-                                                        <p>10</p>
-                                                        <p>8</p>
-                                        </td>
-            <th class="text-center">
-                                          <span class="border-custom">9</span>
-                                        </th>
-
-                                    <th class="text-center green-text">9</th>
-                        
-                                    <th class="text-center green-text">9</th>
-                        
-                        <td></td>
-          </tr>
-                    </tbody>
-        </table>
+        <button id="btnSaveSettings" class="w-full py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold transition">
+          Lưu cài đặt
+        </button>
       </div>
     </div>
+  </div>
 
-    
-    <div class="table-feedback">
-      <div class="media">
-        <img src="page/assets/imgs/table-point.png" class="align-self-center mr-3" alt="...">
-        <div class="media-body deligence-body">
-          <span class="mt-0">BẢNG ĐIỂM</span>
+  <script>
+    // =========================================================================
+    // CLOUDFLARE TURNSTILE ANTI-BOT CALLBACKS
+    // =========================================================================
+    let turnstileToken = null;
+
+    window.onTurnstileSuccess = function (token) {
+      turnstileToken = token;
+      const statusEl = document.getElementById('turnstileStatus');
+      const gateEl = document.getElementById('turnstileGate');
+      if (statusEl) {
+        statusEl.textContent = 'Xác minh thành công! Đang vào NSDN Support Hub...';
+        statusEl.className = 'text-xs text-emerald-600 dark:text-emerald-400 mt-3 font-medium';
+      }
+      setTimeout(() => {
+        if (gateEl) gateEl.classList.add('hidden');
+      }, 450);
+    };
+
+    window.onTurnstileExpired = function () {
+      turnstileToken = null;
+      const statusEl = document.getElementById('turnstileStatus');
+      const gateEl = document.getElementById('turnstileGate');
+      if (gateEl) gateEl.classList.remove('hidden');
+      if (statusEl) {
+        statusEl.textContent = 'Phiên xác minh đã hết hạn, vui lòng xác minh lại.';
+        statusEl.className = 'text-xs text-amber-600 dark:text-amber-400 mt-3';
+      }
+      if (window.turnstile) {
+        window.turnstile.reset('#cfTurnstileWidget');
+      }
+    };
+
+    window.onTurnstileError = function (errorCode) {
+      turnstileToken = null;
+      const statusEl = document.getElementById('turnstileStatus');
+      if (statusEl) {
+        statusEl.textContent = `Không tải được Turnstile (Mã: ${errorCode}). Lưu ý: Widget chỉ chạy trên domain đã khai báo trong Cloudflare (không chạy trực tiếp qua file://).`;
+        statusEl.className = 'text-xs text-rose-500 mt-3';
+      }
+    };
+
+    function requireTurnstile() {
+      if (turnstileToken) return true;
+      const gateEl = document.getElementById('turnstileGate');
+      if (gateEl) gateEl.classList.remove('hidden');
+      return false;
+    }
+
+    // =========================================================================
+    // DÁN ĐẦY ĐỦ GEMINI API KEY CỦA BẠN VÀO DÒNG BÊN DƯỚI:
+    // =========================================================================
+    const DEFAULT_API_KEY = "AQ.Ab8RN6KrxZ2s5ZXDgF3hznJLrh7eROslEeaIncxqs7dzof0Ciw";
+
+    // State
+    let apiKey = localStorage.getItem('nsdn_api_key') || DEFAULT_API_KEY;
+    let humanVoiceName = localStorage.getItem('nsdn_human_voice') || 'Aoede';
+    let autoTTS = localStorage.getItem('nsdn_auto_tts') !== 'false';
+    let currentAgent = 'bot'; // 'bot' | 'human'
+    let chatHistory = JSON.parse(localStorage.getItem('nsdn_chat_history') || '[]');
+    let isTransferring = false;
+    let isCalling = false;
+    let callTimerInterval = null;
+    let callSeconds = 0;
+    let recognition = null;
+    let audioCtx = null;
+    let currentAudio = null;
+
+    // DOM Elements
+    const chatMessages = document.getElementById('chatMessages');
+    const chatForm = document.getElementById('chatForm');
+    const userInput = document.getElementById('userInput');
+    const btnTheme = document.getElementById('btnTheme');
+    const btnSettings = document.getElementById('btnSettings');
+    const settingsModal = document.getElementById('settingsModal');
+    const btnCloseSettings = document.getElementById('btnCloseSettings');
+    const btnSaveSettings = document.getElementById('btnSaveSettings');
+    const inputApiKey = document.getElementById('inputApiKey');
+    const selectHumanVoice = document.getElementById('selectHumanVoice');
+    const checkAutoTTS = document.getElementById('checkAutoTTS');
+    const btnTransferSidebar = document.getElementById('btnTransferSidebar');
+    const btnBackToBotSidebar = document.getElementById('btnBackToBotSidebar');
+    const btnTransferMobile = document.getElementById('btnTransferMobile');
+    const btnClearChat = document.getElementById('btnClearChat');
+    const btnExport = document.getElementById('btnExport');
+    const btnMicInput = document.getElementById('btnMicInput');
+
+    // Call DOM
+    const btnCallTop = document.getElementById('btnCallTop');
+    const callModal = document.getElementById('callModal');
+    const btnCallEnd = document.getElementById('btnCallEnd');
+    const btnCallMute = document.getElementById('btnCallMute');
+    const btnCallTransfer = document.getElementById('btnCallTransfer');
+    const callStatusBadge = document.getElementById('callStatusBadge');
+    const callAgentName = document.getElementById('callAgentName');
+    const callAvatar = document.getElementById('callAvatar');
+    const callTimer = document.getElementById('callTimer');
+    const callTranscript = document.getElementById('callTranscript');
+    const visualizer = document.getElementById('visualizer');
+    const vCtx = visualizer.getContext('2d');
+
+    // Init
+    inputApiKey.value = apiKey;
+    selectHumanVoice.value = humanVoiceName;
+    checkAutoTTS.checked = autoTTS;
+
+    if (localStorage.getItem('nsdn_theme') === 'dark') {
+      document.documentElement.classList.add('dark');
+    }
+
+    function ensureAudioCtx() {
+      if (!audioCtx) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      }
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+    }
+
+    // Play realistic telecom ringback tone "tút... tút..." (440Hz + 480Hz)
+    function playRingTone() {
+      return new Promise((resolve) => {
+        ensureAudioCtx();
+        const now = audioCtx.currentTime;
+        const beepDuration = 0.85;
+        const gap = 0.55;
+
+        [0, 1].forEach((i) => {
+          const start = now + i * (beepDuration + gap);
+          const osc1 = audioCtx.createOscillator();
+          const osc2 = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+
+          osc1.frequency.value = 440;
+          osc2.frequency.value = 480;
+          osc1.type = 'sine';
+          osc2.type = 'sine';
+
+          gain.gain.setValueAtTime(0, start);
+          gain.gain.linearRampToValueAtTime(0.12, start + 0.04);
+          gain.gain.setValueAtTime(0.12, start + beepDuration - 0.04);
+          gain.gain.linearRampToValueAtTime(0, start + beepDuration);
+
+          osc1.connect(gain);
+          osc2.connect(gain);
+          gain.connect(audioCtx.destination);
+
+          osc1.start(start);
+          osc2.start(start);
+          osc1.stop(start + beepDuration);
+          osc2.stop(start + beepDuration);
+        });
+
+        // Pickup click/bip
+        const clickStart = now + 2 * (beepDuration + gap) - 0.1;
+        const clickOsc = audioCtx.createOscillator();
+        const clickGain = audioCtx.createGain();
+        clickOsc.frequency.value = 880;
+        clickGain.gain.setValueAtTime(0.15, clickStart);
+        clickGain.gain.exponentialRampToValueAtTime(0.001, clickStart + 0.12);
+        clickOsc.connect(clickGain);
+        clickGain.connect(audioCtx.destination);
+        clickOsc.start(clickStart);
+        clickOsc.stop(clickStart + 0.12);
+
+        setTimeout(resolve, (2 * (beepDuration + gap) + 0.15) * 1000);
+      });
+    }
+
+    function updateAgentUI() {
+      const sAvatar = document.getElementById('sidebarAvatar');
+      const sName = document.getElementById('sidebarAgentName');
+      const sRole = document.getElementById('sidebarAgentRole');
+      const mName = document.getElementById('mobileAgentName');
+      const mDot = document.getElementById('mobileDot');
+
+      if (currentAgent === 'human') {
+        sAvatar.className = 'w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white flex items-center justify-center text-xl shadow-md';
+        sAvatar.innerHTML = '<i class="fa-solid fa-user-headset"></i>';
+        sName.textContent = 'Minh Anh (CSKH NSDN)';
+        sRole.textContent = `Chuyên viên trực • Giọng ${humanVoiceName}`;
+        mName.textContent = 'Minh Anh (CSKH NSDN)';
+        mDot.className = 'w-2 h-2 rounded-full bg-emerald-500';
+        btnTransferSidebar.classList.add('hidden');
+        btnBackToBotSidebar.classList.remove('hidden');
+        btnTransferMobile.textContent = 'Quay lại Bot';
+
+        callAgentName.textContent = 'Minh Anh (CSKH NSDN)';
+        callAvatar.className = 'relative w-24 h-24 rounded-full bg-gradient-to-tr from-emerald-500 to-teal-500 flex items-center justify-center text-4xl shadow-lg';
+        callAvatar.innerHTML = '<i class="fa-solid fa-user-headset"></i>';
+      } else {
+        sAvatar.className = 'w-12 h-12 rounded-2xl bg-gradient-to-br from-blue-500 to-indigo-600 text-white flex items-center justify-center text-xl shadow-md';
+        sAvatar.innerHTML = '<i class="fa-solid fa-robot"></i>';
+        sName.textContent = 'Bot AI Trợ Lý NSDN';
+        sRole.textContent = 'Trả lời tự động • Giọng Kore';
+        mName.textContent = 'Bot AI Trợ Lý NSDN';
+        mDot.className = 'w-2 h-2 rounded-full bg-blue-500';
+        btnTransferSidebar.classList.remove('hidden');
+        btnBackToBotSidebar.classList.add('hidden');
+        btnTransferMobile.textContent = 'Chuyển hỗ trợ viên';
+
+        callAgentName.textContent = 'Bot AI Trợ Lý NSDN';
+        callAvatar.className = 'relative w-24 h-24 rounded-full bg-gradient-to-tr from-blue-600 to-purple-600 flex items-center justify-center text-4xl shadow-lg';
+        callAvatar.innerHTML = '<i class="fa-solid fa-robot"></i>';
+      }
+    }
+
+    function saveHistory() {
+      localStorage.setItem('nsdn_chat_history', JSON.stringify(chatHistory));
+    }
+
+    function renderMessages() {
+      chatMessages.innerHTML = '';
+      if (chatHistory.length === 0) {
+        appendMessage('bot', 'Xin chào! Mình là **Bot AI Trợ Lý NSDN** (Nhịp Sống Đồng Nai). Bạn cần mình hỗ trợ gì hôm nay? Khi nào muốn gặp người thật, cứ nhắn *"chuyển đến hỗ trợ viên"* nhé!', false);
+        return;
+      }
+      chatHistory.forEach((msg) => appendMessageDOM(msg));
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function formatMarkdown(text) {
+      return text
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+        .replace(/\*(.*?)\*/g, '<em>$1</em>')
+        .replace(/\n/g, '<br/>');
+    }
+
+    function appendMessageDOM(msg) {
+      const wrap = document.createElement('div');
+      if (msg.role === 'system') {
+        wrap.className = 'flex justify-center';
+        wrap.innerHTML = `<span class="text-xs px-3 py-1 rounded-full bg-slate-200/80 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${msg.text}</span>`;
+        chatMessages.appendChild(wrap);
+        return;
+      }
+
+      const isUser = msg.role === 'user';
+      const isHuman = msg.role === 'human';
+      wrap.className = `flex gap-3 ${isUser ? 'justify-end' : 'justify-start'}`;
+
+      const avatarHtml = isUser
+        ? ''
+        : `<div class="w-9 h-9 rounded-xl shrink-0 flex items-center justify-center text-white text-sm shadow ${isHuman ? 'bg-gradient-to-br from-emerald-500 to-teal-600' : 'bg-gradient-to-br from-blue-500 to-indigo-600'}">
+            <i class="fa-solid ${isHuman ? 'fa-user-headset' : 'fa-robot'}"></i>
+          </div>`;
+
+      const bubbleClass = isUser
+        ? 'bg-gradient-to-r from-blue-600 to-indigo-600 text-white rounded-2xl rounded-tr-sm'
+        : 'bg-white dark:bg-slate-800 border border-slate-200/70 dark:border-slate-700 text-slate-800 dark:text-slate-100 rounded-2xl rounded-tl-sm shadow-sm';
+
+      const senderLabel = isUser ? 'Bạn' : (isHuman ? 'Minh Anh • CSKH NSDN' : 'Bot AI Trợ Lý NSDN');
+
+      const actionsHtml = isUser ? '' : `
+        <div class="mt-2 pt-1.5 border-t border-slate-100 dark:border-slate-700/70 flex items-center gap-3 text-xs text-slate-400">
+          <button class="btn-speak hover:text-blue-500 transition" title="Nghe lại"><i class="fa-solid fa-volume-high mr-1"></i>Nghe</button>
+          <button class="btn-copy hover:text-blue-500 transition" title="Sao chép"><i class="fa-regular fa-copy mr-1"></i>Copy</button>
+          <span class="ml-auto text-[10px]">${msg.time || ''}</span>
         </div>
-      </div>
+      `;
 
-      <div class="table-point-content">
-        <p class="evaluate-title">ĐÁNH GIÁ BẰNG NHẬN XÉT KẾT HỢP ĐIỂM SỐ</p>
-        <table class="table table-striped">
-          <thead class="row table-point-display">
-          <tr>
-            <th style="width:20%;">Môn học</th>
-            <th style="width:22%;"><span class="nhan-dai">Đánh giá thường xuyên</span><span class="nhan-ngan">ĐGTX</span></th>
-            <th style="width:6%;" class="text-center"><span class="nhan-dai">Giữa kỳ</span><span class="nhan-ngan">GK</span></th>
-            <th style="width:6%;" class="text-center"><span class="nhan-dai">Cuối kỳ</span><span class="nhan-ngan">CK</span></th>
-            <th style="width:6%;" class="text-center">TBM</th>
-            <th><span class="nhan-dai">Nhận xét của giáo viên</span><span class="nhan-ngan">Nhận xét</span></th>
-          </tr>
-          </thead>
-          <tbody>
-                    <tr>
-            <th scope="row">Giáo dục thể chất</th>
-            <td class="d-md-flex">
-                                          <p>Đ</p>
-                                        </td>
+      wrap.innerHTML = `
+        ${avatarHtml}
+        <div class="max-w-[82%] md:max-w-[70%]">
+          <p class="text-[11px] font-medium text-slate-400 mb-1 ${isUser ? 'text-right' : ''}">${senderLabel}</p>
+          <div class="px-4 py-3 text-sm leading-relaxed ${bubbleClass}">
+            ${formatMarkdown(msg.text)}
+            ${actionsHtml}
+          </div>
+        </div>
+      `;
 
-            <th class="text-center">
-                                          <span class="border-custom">Đ</span>
-                                        </th>
+      if (!isUser) {
+        wrap.querySelector('.btn-speak').addEventListener('click', () => speakText(msg.text, isHuman ? 'human' : 'bot'));
+        wrap.querySelector('.btn-copy').addEventListener('click', (e) => {
+          navigator.clipboard.writeText(msg.text);
+          e.currentTarget.innerHTML = '<i class="fa-solid fa-check mr-1 text-emerald-500"></i>Đã copy';
+          setTimeout(() => { e.currentTarget.innerHTML = '<i class="fa-regular fa-copy mr-1"></i>Copy'; }, 1500);
+        });
+      }
 
-                        <th class="text-center"></th>
-            
-                        <th class="text-center"></th>
-            
-            <td></td>
-          </tr>
-                    <tr>
-            <th scope="row">Nghệ thuật</th>
-            <td class="d-md-flex">
-                                          <p>Đ</p>
-                                                        <p>Đ</p>
-                                        </td>
+      chatMessages.appendChild(wrap);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
 
-            <th class="text-center">
-                                          <span class="border-custom">Đ</span>
-                                        </th>
+    function appendMessage(role, text, save = true) {
+      const time = new Date().toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' });
+      const msg = { role, text, time };
+      if (save) {
+        chatHistory.push(msg);
+        saveHistory();
+      }
+      appendMessageDOM(msg);
+    }
 
-                        <th class="text-center"></th>
-            
-                        <th class="text-center"></th>
-            
-            <td></td>
-          </tr>
-                    <tr>
-            <th scope="row">Nội dung giáo dục của địa phương</th>
-            <td class="d-md-flex">
-                                          <p>Đ</p>
-                                                        <p>Đ</p>
-                                        </td>
+    function showTyping() {
+      const el = document.createElement('div');
+      el.id = 'typingIndicator';
+      el.className = 'flex gap-3 justify-start';
+      el.innerHTML = `
+        <div class="w-9 h-9 rounded-xl shrink-0 flex items-center justify-center text-white text-sm shadow ${currentAgent === 'human' ? 'bg-gradient-to-br from-emerald-500 to-teal-600' : 'bg-gradient-to-br from-blue-500 to-indigo-600'}">
+          <i class="fa-solid ${currentAgent === 'human' ? 'fa-user-headset' : 'fa-robot'}"></i>
+        </div>
+        <div class="px-4 py-3 rounded-2xl rounded-tl-sm bg-white dark:bg-slate-800 border border-slate-200/70 dark:border-slate-700 flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-slate-400 typing-dot"></span>
+          <span class="w-2 h-2 rounded-full bg-slate-400 typing-dot"></span>
+          <span class="w-2 h-2 rounded-full bg-slate-400 typing-dot"></span>
+        </div>
+      `;
+      chatMessages.appendChild(el);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
 
-            <th class="text-center">
-                                          <span class="border-custom">Đ</span>
-                                        </th>
+    function hideTyping() {
+      const el = document.getElementById('typingIndicator');
+      if (el) el.remove();
+    }
 
-                        <th class="text-center"></th>
-            
-                        <th class="text-center"></th>
-            
-            <td></td>
-          </tr>
-                    <tr>
-            <th scope="row">Hoạt động trải nghiệm, hướng nghiệp</th>
-            <td class="d-md-flex">
-                                          <p>Đ</p>
-                                                        <p>Đ</p>
-                                        </td>
+    // Gemini Text Generation
+    async function callGemini(userText, roleMode) {
+      const systemPrompt = roleMode === 'human'
+        ? "Bạn là Minh Anh, chuyên viên CSKH người thật của mạng xã hội giới trẻ Nhịp Sống Đồng Nai (NSDN). Bạn nói chuyện tự nhiên, ấm áp, đời thường, xưng 'mình' gọi 'bạn', thỉnh thoảng dùng từ cảm thán nhẹ nhàng như người thật đang nghe điện thoại/chat hỗ trợ. Không bao giờ tự nhận mình là AI hay máy. Trả lời ngắn gọn, rõ ràng, giải quyết đúng vấn đề của người dùng."
+        : "Bạn là Bot AI Trợ Lý NSDN của mạng xã hội Nhịp Sống Đồng Nai (NSDN). Trả lời mọi câu hỏi ngắn gọn, thân thiện, chuyên nghiệp bằng tiếng Việt. Lưu ý: Nếu người dùng muốn gặp người thật, chỉ cần nhắc họ gõ 'chuyển đến hỗ trợ viên'.";
 
-            <th class="text-center">
-                                          <span class="border-custom">Đ</span>
-                                        </th>
+      if (!apiKey || apiKey.length < 15) {
+        return getFallbackReply(userText, roleMode);
+      }
 
-                        <th class="text-center"></th>
-            
-                        <th class="text-center"></th>
-            
-            <td></td>
-          </tr>
-                    </tbody>
-        </table>
-      </div>
-    </div>
+      try {
+        const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            systemInstruction: { parts: [{ text: systemPrompt }] },
+            contents: [{ role: 'user', parts: [{ text: userText }] }]
+          })
+        });
+        const data = await res.json();
+        const reply = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+        return reply || getFallbackReply(userText, roleMode);
+      } catch (err) {
+        return getFallbackReply(userText, roleMode);
+      }
+    }
 
-      </div>
-</div>
-</div>
-<div style="padding-top: 50px;"></div>
+    function getFallbackReply(text, roleMode) {
+      const t = text.toLowerCase();
+      if (roleMode === 'human') {
+        return "Dạ mình Minh Anh nghe đây ạ! Bạn đang gặp khó khăn gì với tài khoản hay bài viết trên Nhịp Sống Đồng Nai cứ kể chi tiết cho mình nghe để mình hỗ trợ ngay nhé.";
+      }
+      if (t.includes('đăng nhập') || t.includes('google')) {
+        return "Trên **Nhịp Sống Đồng Nai (NSDN)**, bạn chỉ cần nhấn nút **Đăng nhập bằng Google** ở trang chủ để xác thực tài khoản trước khi xem nội dung và đăng bài nhé!";
+      }
+      if (t.includes('duyệt') || t.includes('kiểm duyệt')) {
+        return "Bài viết trên NSDN được kiểm duyệt tự động bằng AI để đảm bảo cộng đồng văn minh. Nếu bài bị giữ lại nhầm, bạn có thể nhắn **chuyển đến hỗ trợ viên** để Minh Anh kiểm tra trực tiếp cho bạn.";
+      }
+      return "Cảm ơn bạn đã nhắn tin cho **NSDN**! Mình đã ghi nhận câu hỏi của bạn. Nếu cần hỗ trợ chuyên sâu hơn, bạn cứ nhắn **chuyển đến hỗ trợ viên** để mình nối máy sang Minh Anh nhé!";
+    }
 
-<script src="page/assets/jquery/jquery-3.6.4.min.js"></script>
-<script src="page/assets/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="page/assets/index.js?v=30122026"></script>
+    // Gemini TTS Audio (2 distinct voices: Kore for Bot, Aoede/Zephyr/Puck for Human)
+    function pcmToWavUrl(base64Pcm, sampleRate = 24000) {
+      const binary = atob(base64Pcm);
+      const len = binary.length;
+      const bytes = new Uint8Array(len);
+      for (let i = 0; i < len; i++) bytes[i] = binary.charCodeAt(i);
+
+      const buffer = new ArrayBuffer(44 + len);
+      const view = new DataView(buffer);
+      const writeStr = (off, s) => { for (let i = 0; i < s.length; i++) view.setUint8(off + i, s.charCodeAt(i)); };
+
+      writeStr(0, 'RIFF');
+      view.setUint32(4, 36 + len, true);
+      view.setUint8(8, 87); view.setUint8(9, 65); view.setUint8(10, 86); view.setUint8(11, 69); // WAVE
+      writeStr(12, 'fmt ');
+      view.setUint32(16, 16, true);
+      view.setUint16(20, 1, true);
+      view.setUint16(22, 1, true);
+      view.setUint32(24, sampleRate, true);
+      view.setUint32(28, sampleRate * 2, true);
+      view.setUint16(32, 2, true);
+      view.setUint16(34, 16, true);
+      writeStr(36, 'data');
+      view.setUint32(40, len, true);
+      new Uint8Array(buffer, 44).set(bytes);
+
+      return URL.createObjectURL(new Blob([buffer], { type: 'audio/wav' }));
+    }
+
+    async function speakText(text, roleMode = currentAgent) {
+      const cleanText = text.replace(/\*\*/g, '').replace(/\*/g, '').trim();
+      if (!cleanText) return;
+
+      if (currentAudio) {
+        currentAudio.pause();
+        currentAudio = null;
+      }
+      window.speechSynthesis.cancel();
+
+      const voiceName = roleMode === 'human' ? humanVoiceName : 'Kore';
+
+      if (apiKey && apiKey.length >= 15) {
+        try {
+          const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=${encodeURIComponent(apiKey)}`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              contents: [{ parts: [{ text: cleanText }] }],
+              generationConfig: {
+                responseModalities: ['AUDIO'],
+                speechConfig: {
+                  voiceConfig: {
+                    prebuiltVoiceConfig: { voiceName }
+                  }
+                }
+              }
+            })
+          });
+          const data = await res.json();
+          const b64 = data?.candidates?.[0]?.content?.parts?.[0]?.inlineData?.data;
+          if (b64) {
+            const url = pcmToWavUrl(b64, 24000);
+            currentAudio = new Audio(url);
+            await currentAudio.play();
+            return;
+          }
+        } catch (e) {
+          // Fallback to browser TTS below
+        }
+      }
+
+      // Fallback Web Speech API
+      const utter = new SpeechSynthesisUtterance(cleanText);
+      utter.lang = 'vi-VN';
+      utter.rate = roleMode === 'human' ? 1.02 : 1.08;
+      utter.pitch = roleMode === 'human' ? 1.15 : 0.92;
+      window.speechSynthesis.speak(utter);
+    }
+
+    // Transfer to Human Support with realistic ring tone
+    async function transferToHuman() {
+      if (isTransferring || currentAgent === 'human') return;
+      isTransferring = true;
+
+      appendMessage('system', '📞 Đang chuyển máy đến Chuyên viên CSKH Minh Anh...');
+      if (isCalling) {
+        callStatusBadge.textContent = 'Đang đổ chuông chuyển máy...';
+        callTranscript.textContent = 'Đang kết nối tới Chuyên viên Minh Anh...';
+      }
+
+      await playRingTone();
+
+      currentAgent = 'human';
+      isTransferring = false;
+      updateAgentUI();
+
+      appendMessage('system', '✅ Đã kết nối với Chuyên viên Minh Anh (NSDN)');
+      const greeting = "Alo, xin chào bạn! Mình là Minh Anh, chuyên viên hỗ trợ của Nhịp Sống Đồng Nai đây ạ. Bạn đang cần mình giúp gì nào?";
+      appendMessage('human', greeting);
+
+      if (isCalling) {
+        callStatusBadge.textContent = 'Đang trò chuyện với Minh Anh';
+        callTranscript.textContent = greeting;
+      }
+
+      if (autoTTS || isCalling) {
+        await speakText(greeting, 'human');
+      }
+    }
+
+    function backToBot() {
+      currentAgent = 'bot';
+      updateAgentUI();
+      appendMessage('system', '🤖 Đã quay lại trò chuyện với Bot AI Trợ Lý NSDN');
+    }
+
+    function isTransferIntent(text) {
+      const t = text.toLowerCase();
+      return (
+        t.includes('chuyển đến hỗ trợ viên') ||
+        t.includes('gặp hỗ trợ viên') ||
+        t.includes('gặp người thật') ||
+        t.includes('chuyển máy') ||
+        t.includes('gặp nhân viên') ||
+        t.includes('chuyển cskh')
+      );
+    }
+
+    async function handleSendMessage(rawText) {
+      if (!requireTurnstile()) return;
+
+      const text = rawText.trim();
+      if (!text) return;
+
+      appendMessage('user', text);
+      userInput.value = '';
+
+      if (currentAgent === 'bot' && isTransferIntent(text)) {
+        await transferToHuman();
+        return;
+      }
+
+      showTyping();
+      const reply = await callGemini(text, currentAgent);
+      hideTyping();
+
+      appendMessage(currentAgent, reply);
+      if (autoTTS || isCalling) {
+        speakText(reply, currentAgent);
+      }
+      if (isCalling) {
+        callTranscript.textContent = reply;
+      }
+    }
+
+    // Event Listeners
+    chatForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      handleSendMessage(userInput.value);
+    });
+
+    document.querySelectorAll('.faq-btn, .chip-btn').forEach((btn) => {
+      if (btn.id === 'btnClearChat') return;
+      btn.addEventListener('click', () => handleSendMessage(btn.textContent));
+    });
+
+    btnTransferSidebar.addEventListener('click', transferToHuman);
+    btnBackToBotSidebar.addEventListener('click', backToBot);
+    btnTransferMobile.addEventListener('click', () => {
+      if (currentAgent === 'human') backToBot();
+      else transferToHuman();
+    });
+
+    btnClearChat.addEventListener('click', () => {
+      if (!confirm('Bạn có chắc muốn xóa toàn bộ lịch sử trò chuyện?')) return;
+      chatHistory = [];
+      saveHistory();
+      renderMessages();
+    });
+
+    btnExport.addEventListener('click', () => {
+      const content = chatHistory.map((m) => `[${m.time || ''}] ${m.role.toUpperCase()}: ${m.text}`).join('\n');
+      const blob = new Blob([content || 'Chưa có tin nhắn.'], { type: 'text/plain;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `NSDN-CSKH-${new Date().toISOString().slice(0, 10)}.txt`;
+      a.click();
+    });
+
+    btnTheme.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      localStorage.setItem('nsdn_theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+    });
+
+    // Rating
+    document.querySelectorAll('.star-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const star = Number(btn.dataset.star);
+        document.querySelectorAll('.star-btn').forEach((b) => {
+          const v = Number(b.dataset.star);
+          b.classList.toggle('text-amber-400', v <= star);
+          b.classList.toggle('text-slate-300', v > star);
+          b.classList.toggle('dark:text-slate-600', v > star);
+        });
+        document.getElementById('ratingMsg').classList.remove('hidden');
+      });
+    });
+
+    // Settings
+    btnSettings.addEventListener('click', () => settingsModal.classList.remove('hidden'));
+    btnCloseSettings.addEventListener('click', () => settingsModal.classList.add('hidden'));
+    btnSaveSettings.addEventListener('click', () => {
+      apiKey = inputApiKey.value.trim();
+      humanVoiceName = selectHumanVoice.value;
+      autoTTS = checkAutoTTS.checked;
+      localStorage.setItem('nsdn_api_key', apiKey);
+      localStorage.setItem('nsdn_human_voice', humanVoiceName);
+      localStorage.setItem('nsdn_auto_tts', String(autoTTS));
+      updateAgentUI();
+      settingsModal.classList.add('hidden');
+    });
+
+    // Speech Recognition
+    const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+    function startVoiceInput(onResult) {
+      if (!SpeechRec) {
+        alert('Trình duyệt của bạn chưa hỗ trợ nhận diện giọng nói. Hãy dùng Chrome hoặc Cốc Cốc.');
+        return;
+      }
+      if (recognition) recognition.stop();
+      recognition = new SpeechRec();
+      recognition.lang = 'vi-VN';
+      recognition.interimResults = false;
+      recognition.onresult = (e) => {
+        const text = e.results[0][0].transcript;
+        onResult(text);
+      };
+      recognition.start();
+    }
+
+    btnMicInput.addEventListener('click', () => {
+      if (!requireTurnstile()) return;
+      startVoiceInput((text) => {
+        userInput.value = text;
+        handleSendMessage(text);
+      });
+    });
+
+    // Voice Call Modal
+    let vizRAF = null;
+    function drawVisualizer() {
+      const w = visualizer.width;
+      const h = visualizer.height;
+      vCtx.clearRect(0, 0, w, h);
+      const bars = 28;
+      const barW = w / bars;
+      const t = Date.now() / 180;
+      for (let i = 0; i < bars; i++) {
+        const amp = (Math.sin(t + i * 0.45) * 0.5 + 0.5) * (h * 0.72) + 8;
+        vCtx.fillStyle = currentAgent === 'human' ? '#10b981' : '#3b82f6';
+        vCtx.beginPath();
+        vCtx.roundRect(i * barW + 2, (h - amp) / 2, barW - 4, amp, 4);
+        vCtx.fill();
+      }
+      if (isCalling) vizRAF = requestAnimationFrame(drawVisualizer);
+    }
+
+    btnCallTop.addEventListener('click', () => {
+      if (!requireTurnstile()) return;
+      ensureAudioCtx();
+      isCalling = true;
+      callModal.classList.remove('hidden');
+      callStatusBadge.textContent = currentAgent === 'human' ? 'Đang trò chuyện với Minh Anh' : 'Đang gọi Bot AI NSDN';
+      callSeconds = 0;
+      callTimer.textContent = '00:00';
+      callTimerInterval = setInterval(() => {
+        callSeconds++;
+        const m = String(Math.floor(callSeconds / 60)).padStart(2, '0');
+        const s = String(callSeconds % 60).padStart(2, '0');
+        callTimer.textContent = `${m}:${s}`;
+      }, 1000);
+      drawVisualizer();
+      startVoiceInput((text) => {
+        callTranscript.textContent = `Bạn: "${text}"`;
+        handleSendMessage(text);
+      });
+    });
+
+    btnCallMute.addEventListener('click', () => {
+      startVoiceInput((text) => {
+        callTranscript.textContent = `Bạn: "${text}"`;
+        handleSendMessage(text);
+      });
+    });
+
+    btnCallTransfer.addEventListener('click', transferToHuman);
+
+    btnCallEnd.addEventListener('click', () => {
+      isCalling = false;
+      clearInterval(callTimerInterval);
+      cancelAnimationFrame(vizRAF);
+      if (recognition) recognition.stop();
+      if (currentAudio) currentAudio.pause();
+      window.speechSynthesis.cancel();
+      callModal.classList.add('hidden');
+    });
+
+    // Boot
+    updateAgentUI();
+    renderMessages();
+  </script>
 </body>
-
 </html>
